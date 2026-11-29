@@ -1,0 +1,245 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #263b50;
+    background: #edf2f7;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(120deg, #172b40, #365570, #263b50);
+    color: white;
+    text-align: center;
+    padding: 65px 20px 75px;
+    position: relative;
+    overflow: hidden;
+}
+
+header::before {
+    content: "";
+    position: absolute;
+    width: 260px;
+    height: 260px;
+    border: 35px solid #ffffff10;
+    border-radius: 50%;
+    top: -140px;
+    left: -60px;
+}
+
+header::after {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    border: 30px solid #ffffff10;
+    border-radius: 50%;
+    bottom: -150px;
+    right: 5%;
+}
+
+header h1 {
+    font-size: 35px;
+    letter-spacing: 4px;
+    margin-bottom: 12px;
+    position: relative;
+}
+
+header p {
+    color: #d5e1ed;
+    font-size: 15px;
+    position: relative;
+}
+
+/* MAIN */
+main {
+    padding: 55px 25px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    background:
+        radial-gradient(circle at 5% 15%, #c9d9e9 0, transparent 25%),
+        radial-gradient(circle at 95% 80%, #cbdbea 0, transparent 28%),
+        linear-gradient(135deg, #f4f7fa, #e8eef5);
+}
+
+main h2 {
+    font-size: 27px;
+    margin-bottom: 10px;
+    color: #263b50;
+}
+
+.subtitle {
+    color: #788b9e;
+    margin-bottom: 40px;
+    font-size: 14px;
+}
+
+.subtitle::before,
+.subtitle::after {
+    content: "✦";
+    color: #7899b8;
+    margin: 0 12px;
+}
+
+/* CONTAINER */
+.container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    max-width: 1000px;
+    margin: auto;
+    position: relative;
+    z-index: 1;
+}
+
+/* CARD */
+.card {
+    background: linear-gradient(145deg, #ffffff, #f5f8fc);
+    padding: 32px 20px;
+    border-radius: 20px;
+    box-shadow:
+        0 8px 20px #263b5012,
+        0 2px 5px #263b5008;
+    border: 1px solid #ffffff;
+    position: relative;
+    overflow: hidden;
+    transition: 0.35s ease;
+}
+
+/* DEKORASI KARTU */
+.card::before {
+    content: "";
+    position: absolute;
+    width: 120px;
+    height: 120px;
+    background: #dce8f3;
+    border-radius: 50%;
+    top: -65px;
+    right: -40px;
+    transition: 0.4s;
+}
+
+.card::after {
+    content: "";
+    position: absolute;
+    height: 5px;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    background: linear-gradient(90deg, #263b50, #83a9cc);
+}
+
+.card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 15px 30px #263b5030;
+}
+
+.card:hover::before {
+    transform: scale(1.5);
+}
+
+/* NOMOR PROFIL */
+.card .number {
+    position: absolute;
+    top: 16px;
+    left: 18px;
+    font-size: 12px;
+    font-weight: bold;
+    color: #91a7bd;
+    letter-spacing: 1px;
+}
+
+/* FOTO */
+.card img {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+    outline: 3px solid #d9e5f0;
+    margin-bottom: 22px;
+    position: relative;
+    z-index: 1;
+}
+
+/* NAMA */
+.card h3 {
+    font-size: 19px;
+    margin-bottom: 20px;
+    color: #263b50;
+    position: relative;
+    z-index: 1;
+}
+
+/* TOMBOL */
+.card a {
+    display: inline-block;
+    background: linear-gradient(120deg, #263b50, #456783);
+    color: white;
+    text-decoration: none;
+    padding: 11px 30px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+    position: relative;
+    z-index: 1;
+}
+
+.card a:hover {
+    background: #172b40;
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+    background: #1d3044;
+    color: #d6e0eb;
+    text-align: center;
+    padding: 23px;
+    font-size: 13px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 750px) {
+    .container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 480px) {
+    main {
+        padding: 40px 15px;
+    }
+
+    .container {
+        gap: 14px;
+    }
+
+    .card {
+        padding: 28px 10px;
+    }
+
+    .card img {
+        width: 95px;
+        height: 95px;
+    }
+
+    .card h3 {
+        font-size: 15px;
+    }
+
+    .card a {
+        padding: 9px 20px;
+    }
+}
